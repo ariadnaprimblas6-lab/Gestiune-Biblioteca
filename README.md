@@ -77,13 +77,11 @@ Diagrama UML prezintă interacțiunea bibliotecarului cu principalele funcționa
 
 Diagrama este disponibilă în directorul `diagrams/`.
 
-![Diagrama UML](diagrams/Diagrama-UML.png)
-
 ## 7. Prototipul Figma
 
 Prototipul interactiv al aplicației poate fi accesat prin următorul link:
 
-**[Accesează prototipul Figma](INSEREAZA_LINK_FIGMA)**
+**[Accesează prototipul Figma](https://www.figma.com/proto/RQZONjgsj9wDp1vxfh8d7W/bibliotecaa?node-id=4-130&p=f&t=f8LpVJO00KOwlDiQ-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1)**
 
 Prototipul include cele trei ecrane principale conectate prin intermediul funcției Prototype din Figma.
 
